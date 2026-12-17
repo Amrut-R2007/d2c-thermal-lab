@@ -1,5 +1,7 @@
 # D2C Thermal Lab
 
+**Live Demo:** https://amrut-r2007.github.io/d2c-thermal-lab/
+
 Interactive 3D CAD web application for **Direct-to-Chip (D2C) Liquid Cooling** and **Traffic-Aware Sector Flow Routing**, built with React, Three.js (`@react-three/fiber` & `@react-three/drei`), Tailwind CSS, and Lucide icons.
 
 ## Features
